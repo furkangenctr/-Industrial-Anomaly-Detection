@@ -64,6 +64,45 @@ The anomaly detection model was tested using two different sensor data scenarios
 
 The test results demonstrate that the developed Autoencoder-based system can identify abnormal patterns in the tested industrial sensor data.
 :::
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/furkangenctr/-Industrial-Anomaly-Detection.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd -Industrial-Anomaly-Detection
+```
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Running the Project
+
+Run the anomaly detection system:
+
+```bash
+python predict.py
+```
+
+The system loads the trained Autoencoder model and scaler, processes industrial sensor data, and predicts whether the input is NORMAL or ANOMALY.
+
+## Requirements
+
+- Python
+- TensorFlow
+- NumPy
+- Pandas
+- Scikit-learn
+- Joblib
+- Matplotlib
 Completed model development and uploaded project files to GitHub.
 ## Model Comparison
 
