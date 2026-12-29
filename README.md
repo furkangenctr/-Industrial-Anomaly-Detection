@@ -46,3 +46,8 @@ Furkan Genç
 ## Project Status
 
 Completed model development and uploaded project files to GitHub.
+## Model Comparison
+
+The following figure shows the model comparison results.
+
+![Model Comparison](model_comparison.png)
