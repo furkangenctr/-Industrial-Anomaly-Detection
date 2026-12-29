@@ -1,0 +1,12 @@
+{
+    "model_name": "Huber",
+    "threshold": 1.0822865711613026,
+    "features": [
+        "Temperature",
+        "Vibration",
+        "Pressure",
+        "Motor_RPM",
+        "Current",
+        "Working_Hours"
+    ]
+}
