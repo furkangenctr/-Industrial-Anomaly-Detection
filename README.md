@@ -44,7 +44,26 @@ The project uses an Autoencoder-based deep learning approach for anomaly detecti
 Furkan Genç
 
 ## Project Status
+:::writingblock{type="document"}
+## Model Testing Results
 
+The anomaly detection model was tested using two different sensor data scenarios.
+
+| Test Scenario | Reconstruction Error | Threshold | Prediction |
+|---|---:|---:|---|
+| Normal Data | 0.0714 | 1.0822 | NORMAL |
+| Abnormal Data | 86.2376 | 1.0822 | ANOMALY |
+
+### Test Analysis
+
+- The normal test sample produced an error below the threshold.
+- The abnormal test sample produced an error above the threshold.
+- The Autoencoder successfully distinguished these two test scenarios.
+
+### Conclusion
+
+The test results demonstrate that the developed Autoencoder-based system can identify abnormal patterns in the tested industrial sensor data.
+:::
 Completed model development and uploaded project files to GitHub.
 ## Model Comparison
 
